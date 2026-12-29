@@ -1,0 +1,95 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+@theme {
+    --font-sans: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+    --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Times New Roman', serif;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Casa Amate 62 — admin shell                                                */
+/* -------------------------------------------------------------------------- */
+
+.fi-body {
+    @apply bg-[#fffaf0] text-[#002b6f];
+}
+
+.fi-simple-layout {
+    @apply bg-[#fffaf0];
+}
+
+.fi-simple-main {
+    @apply bg-white ring-[#cfe8ff];
+}
+
+.fi-topbar {
+    @apply bg-[#cfe8ff]/80 backdrop-blur-md;
+}
+
+.fi-sidebar {
+    @apply bg-[#fffaf0] ring-[#abd6ff]/60;
+}
+
+.fi-sidebar-header {
+    @apply bg-[#fffaf0] ring-[#abd6ff]/40;
+}
+
+.fi-sidebar-item-button {
+    @apply text-[#002b6f];
+}
+
+.fi-sidebar-item-button:hover {
+    @apply bg-[#cfe8ff]/70;
+}
+
+.fi-sidebar-item-active .fi-sidebar-item-button {
+    @apply bg-[#002b6f] text-white;
+}
+
+.fi-sidebar-item-active .fi-sidebar-item-button:hover {
+    @apply bg-[#003b97] text-white;
+}
+
+.fi-sidebar-group-label {
+    @apply text-[#002b6f]/70 uppercase tracking-wider;
+}
+
+.fi-header-heading {
+    font-family: var(--font-serif);
+    @apply text-[#002b6f] font-normal;
+}
+
+.fi-section {
+    @apply bg-white ring-[#cfe8ff]/80;
+}
+
+.fi-section-header-heading {
+    font-family: var(--font-serif);
+    @apply text-[#002b6f] font-normal;
+}
+
+.fi-btn-primary {
+    @apply bg-[#002b6f] text-white hover:bg-[#003b97];
+}
+
+.fi-tabs-item-active-button {
+    @apply text-[#002b6f];
+}
+
+.fi-fo-toggle-button:checked,
+.fi-fo-toggle button[aria-checked='true'] {
+    @apply bg-[#0299b3];
+}
+
+/* Login */
+.fi-simple-page .fi-logo {
+    @apply mb-2;
+}
+
+.amate-login-eyebrow {
+    font-family: var(--font-serif);
+    @apply text-center text-sm tracking-[0.18em] uppercase text-[#002b6f]/70 mb-6;
+}

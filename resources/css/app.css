@@ -1,0 +1,256 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+/* -------------------------------------------------------------------------- */
+/* Brand titles — PP Editorial Old (resources/fonts/ppe → Vite)               */
+/* -------------------------------------------------------------------------- */
+
+@font-face {
+    font-family: 'PP Editorial Old';
+    src: url('../fonts/ppe/PPEditorialOld-Ultralight.otf') format('opentype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP Editorial Old';
+    src: url('../fonts/ppe/PPEditorialOld-UltralightItalic.otf') format('opentype');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP Editorial Old';
+    src: url('../fonts/ppe/PPEditorialOld-Regular.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP Editorial Old';
+    src: url('../fonts/ppe/PPEditorialOld-Italic.otf') format('opentype');
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP Editorial Old';
+    src: url('../fonts/ppe/PPEditorialOld-Ultrabold.otf') format('opentype');
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'PP Editorial Old';
+    src: url('../fonts/ppe/PPEditorialOld-UltraboldItalic.otf') format('opentype');
+    font-weight: 800;
+    font-style: italic;
+    font-display: swap;
+}
+
+@theme {
+    --font-sans: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+        'Noto Color Emoji';
+    --font-serif: 'PP Editorial Old', 'Iowan Old Style', Palatino, Georgia, 'Times New Roman', serif;
+    --font-display: var(--font-serif);
+
+    --breakpoint-md: 768px;
+
+    /* Brand palette — 500 / 300 / 100 */
+    --color-teal-500: #0299b3;
+    --color-teal-300: #01b1d0;
+    --color-teal-100: #00c6e8;
+
+    --color-deep-blue-500: #002b6f;
+    --color-deep-blue-300: #003b97;
+    --color-deep-blue-100: #0047b8;
+
+    --color-blue-500: #76bcff;
+    --color-blue-300: #abd6ff;
+    --color-blue-100: #cfe8ff;
+
+    --color-beige-500: #ffebc8;
+    --color-beige-300: #fff3de;
+    --color-beige-100: #fffaf0;
+
+    --color-black-500: #000000;
+    --color-black-300: #808080;
+    --color-black-100: #cccccc;
+
+    --color-white: #ffffff;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Headlines — Regular / Italic (use `italic` for italic)                     */
+/* -------------------------------------------------------------------------- */
+
+@utility text-h1 {
+    font-family: var(--font-serif);
+    font-size: 2.5rem; /* 40px mobile */
+    line-height: 1.2;
+    font-weight: 400;
+
+    @media (width >= theme(--breakpoint-md)) {
+        font-size: 3rem; /* 48px */
+        line-height: 3.625rem; /* 58px */
+    }
+}
+
+@utility text-h2 {
+    font-family: var(--font-serif);
+    font-size: 2.25rem; /* 36px mobile */
+    line-height: 1.2;
+    font-weight: 400;
+
+    @media (width >= theme(--breakpoint-md)) {
+        font-size: 2.5rem; /* 40px */
+        line-height: 3rem; /* 48px */
+    }
+}
+
+@utility text-h3 {
+    font-family: var(--font-serif);
+    font-size: 2rem; /* 32px */
+    line-height: 2.25rem; /* 36px */
+    font-weight: 400;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Subtitles                                                                  */
+/* -------------------------------------------------------------------------- */
+
+@utility text-s1 {
+    font-family: var(--font-display);
+    font-size: 1.5rem; /* 24px mobile */
+    line-height: 1.75rem; /* 28px */
+    font-weight: 400;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    @media (width >= theme(--breakpoint-md)) {
+        font-size: 1.875rem; /* 30px */
+    }
+}
+
+@utility text-s2 {
+    font-family: var(--font-sans);
+    font-size: 1.25rem; /* 20px */
+    line-height: 1.5rem; /* 24px */
+    font-weight: 600; /* Semi Bold — pair with `italic` for Semi Bold Italic */
+}
+
+/* -------------------------------------------------------------------------- */
+/* Body — Regular / Medium (use `font-medium` for Medium)                     */
+/* -------------------------------------------------------------------------- */
+
+@utility text-b1 {
+    font-family: var(--font-sans);
+    font-size: 1.25rem; /* 20px mobile */
+    line-height: 1.5rem; /* 24px */
+    font-weight: 400;
+
+    @media (width >= theme(--breakpoint-md)) {
+        font-size: 1.375rem; /* 22px */
+    }
+}
+
+@utility text-b2 {
+    font-family: var(--font-sans);
+    font-size: 1rem; /* 16px mobile */
+    line-height: 1.5rem; /* 24px */
+    font-weight: 400;
+
+    @media (width >= theme(--breakpoint-md)) {
+        font-size: 1.125rem; /* 18px */
+    }
+}
+
+@utility text-b3 {
+    font-family: var(--font-sans);
+    font-size: 0.875rem; /* 14px mobile */
+    line-height: 1.25rem; /* 20px */
+    font-weight: 400;
+
+    @media (width >= theme(--breakpoint-md)) {
+        font-size: 1rem; /* 16px */
+    }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Label                                                                      */
+/* -------------------------------------------------------------------------- */
+
+@utility text-label {
+    font-family: var(--font-sans);
+    font-size: 0.625rem; /* 10px mobile */
+    line-height: 1rem; /* 16px */
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+
+    @media (width >= theme(--breakpoint-md)) {
+        font-size: 0.75rem; /* 12px */
+    }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Buttons — Regular / Underline (use `underline` for underline style)        */
+/* -------------------------------------------------------------------------- */
+
+@utility text-btn-lg {
+    font-family: var(--font-sans);
+    font-size: 1rem; /* 16px mobile */
+    line-height: 1.5rem; /* 24px / 160% */
+    font-weight: 400;
+
+    @media (width >= theme(--breakpoint-md)) {
+        font-size: 1.25rem; /* 20px */
+    }
+}
+
+@utility text-btn-md {
+    font-family: var(--font-sans);
+    font-size: 0.875rem; /* 14px mobile */
+    line-height: 1.25rem; /* 20px / 160% */
+    font-weight: 400;
+
+    @media (width >= theme(--breakpoint-md)) {
+        font-size: 1rem; /* 16px */
+    }
+}
+
+@utility text-btn-sm {
+    font-family: var(--font-sans);
+    font-size: 0.75rem; /* 12px mobile */
+    line-height: 1rem; /* 16px / 160% */
+    font-weight: 400;
+
+    @media (width >= theme(--breakpoint-md)) {
+        font-size: 0.875rem; /* 14px */
+    }
+}
+
+@layer base {
+    [x-cloak] {
+        display: none !important;
+    }
+
+    h1,
+    h2,
+    h3 {
+        text-wrap: balance;
+    }
+
+    p {
+        text-wrap: pretty;
+    }
+}
